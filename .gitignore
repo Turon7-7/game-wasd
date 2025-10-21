@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# Environment fayllar (sirli ma'lumotlar)
+.env
+.env.local
+.env.*.local
+
+# Log fayllar
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+
+# IDE sozlamalari
+.vscode/
+.idea/
+
+# OS fayllar
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+
+
